@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "37242cea36ed4a723856",
+  "position": {
+    "x": 20.0,
+    "y": 90,
+    "z": 4000,
+    "width": 238.4,
+    "height": 110,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Female %"
+                }
+              },
+              "queryRef": "beneficiaries.Female %",
+              "nativeQueryRef": "Female %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "984b4f02a31c28064d13",
+  "position": {
+    "x": 20,
+    "y": 485,
+    "z": 11000,
+    "width": 1240,
+    "height": 225,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "state"
+                }
+              },
+              "queryRef": "beneficiaries.state",
+              "nativeQueryRef": "state"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "lga"
+                }
+              },
+              "queryRef": "beneficiaries.lga",
+              "nativeQueryRef": "lga"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Total Beneficiaries"
+                }
+              },
+              "queryRef": "beneficiaries.Total Beneficiaries",
+              "nativeQueryRef": "Total Beneficiaries"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "PSS Access %"
+                }
+              },
+              "queryRef": "beneficiaries.PSS Access %",
+              "nativeQueryRef": "PSS Access %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Referred %"
+                }
+              },
+              "queryRef": "beneficiaries.Referred %",
+              "nativeQueryRef": "Referred %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Livelihood Participation %"
+                }
+              },
+              "queryRef": "beneficiaries.Livelihood Participation %",
+              "nativeQueryRef": "Livelihood Participation %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Avg Satisfaction"
+                }
+              },
+              "queryRef": "beneficiaries.Avg Satisfaction",
+              "nativeQueryRef": "Avg Satisfaction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Satisfied %"
+                }
+              },
+              "queryRef": "beneficiaries.Satisfied %",
+              "nativeQueryRef": "Satisfied %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'LGA indicator table'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

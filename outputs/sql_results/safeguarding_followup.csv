@@ -1,0 +1,13 @@
+beneficiary_id,state,lga,sex,age_group,school_attendance
+PSB133,Borno,Jere,Male,10-14,Yes
+PSB134,Borno,Jere,Female,10-14,No
+PSB154,Borno,Jere,Male,10-14,No
+PSB144,Borno,Maiduguri (MMC),Male,10-14,No
+PSB058,Yobe,Damaturu,Female,10-14,Yes
+PSB141,Yobe,Damaturu,Female,10-14,No
+PSB021,Yobe,Fune,Male,10-14,No
+PSB082,Yobe,Fune,Female,10-14,Yes
+PSB101,Yobe,Fune,Male,10-14,No
+PSB187,Yobe,Fune,Female,10-14,Yes
+PSB191,Yobe,Fune,Female,10-14,Yes
+PSB194,Yobe,Fune,Male,10-14,No
