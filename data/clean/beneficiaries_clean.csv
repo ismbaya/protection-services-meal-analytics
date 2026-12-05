@@ -1,0 +1,197 @@
+beneficiary_id,state,lga,sex,age_group,disability_status,displacement_status,livelihood_participation,school_attendance,psychosocial_support_access,protection_incident_referral,referral_service_type,satisfaction_score,age_band,flag_child_livelihood,satisfied,satisfaction_level,age_group_order
+PSB001,Yobe,Fune,Male,25-34,No,Returnee,No,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,4
+PSB002,Yobe,Fune,Female,35-49,No,IDP,Yes,No,Yes,Yes,GBV,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB003,Borno,Jere,Male,18-24,No,Returnee,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB004,Borno,Jere,Male,35-49,No,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB005,Yobe,Damaturu,Female,35-49,No,Returnee,No,No,Yes,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,5
+PSB006,Yobe,Fune,Male,35-49,No,Returnee,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB007,Yobe,Damaturu,Male,35-49,No,Returnee,No,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB008,Borno,Maiduguri (MMC),Male,18-24,No,Returnee,Yes,Yes,Yes,Yes,Livelihood Support,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB009,Borno,Jere,Male,35-49,Yes,IDP,No,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB010,Borno,Jere,Male,25-34,No,IDP,No,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,4
+PSB011,Borno,Maiduguri (MMC),Female,18-24,No,Host Community,Yes,Yes,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB012,Borno,Jere,Male,35-49,Yes,Returnee,Yes,No,Yes,Yes,Child Protection,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB013,Yobe,Fune,Female,25-34,No,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB014,Borno,Jere,Female,18-24,No,IDP,No,Yes,No,Yes,Not recorded,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB015,Yobe,Damaturu,Male,25-34,No,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB016,Yobe,Fune,Male,25-34,Yes,Host Community,Yes,No,No,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,4
+PSB017,Borno,Maiduguri (MMC),Female,35-49,No,Host Community,Yes,No,Yes,Yes,MHPSS,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB018,Borno,Jere,Male,35-49,No,Host Community,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB019,Borno,Jere,Male,18-24,No,IDP,Yes,Yes,No,Yes,Not recorded,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB020,Yobe,Damaturu,Male,35-49,No,Host Community,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB021,Yobe,Fune,Male,10-14,No,IDP,Yes,No,Yes,No,Not applicable,5,Child (10-17),Yes,Yes,5 Very satisfied,1
+PSB022,Yobe,Damaturu,Male,35-49,No,IDP,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB023,Yobe,Fune,Male,25-34,Yes,Returnee,No,No,No,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,4
+PSB024,Yobe,Damaturu,Male,35-49,No,IDP,Yes,No,Yes,Yes,GBV,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB025,Borno,Maiduguri (MMC),Female,35-49,No,Host Community,Yes,No,No,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB026,Borno,Jere,Male,18-24,No,Returnee,No,No,Yes,Yes,MHPSS,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB027,Yobe,Fune,Female,18-24,No,IDP,Yes,Yes,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,3
+PSB028,Yobe,Damaturu,Female,18-24,No,Returnee,Yes,Yes,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB029,Yobe,Fune,Male,35-49,Yes,Host Community,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB030,Borno,Jere,Male,25-34,No,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB031,Borno,Maiduguri (MMC),Female,35-49,No,Returnee,Yes,No,Yes,Yes,Education Support,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB032,Borno,Jere,Female,18-24,No,Host Community,Yes,Yes,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB033,Borno,Jere,Female,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB034,Yobe,Damaturu,Female,35-49,No,IDP,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB035,Borno,Maiduguri (MMC),Female,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB036,Borno,Jere,Female,25-34,Yes,IDP,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB037,Yobe,Fune,Female,25-34,Yes,Returnee,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB038,Yobe,Damaturu,Male,25-34,No,Returnee,Yes,No,No,Yes,Child Protection,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB039,Borno,Jere,Female,18-24,No,Returnee,No,Yes,Yes,Yes,Livelihood Support,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB040,Yobe,Fune,Female,15-17,No,Host Community,No,Yes,No,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB041,Borno,Maiduguri (MMC),Female,25-34,No,IDP,No,No,No,Yes,Education Support,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB042,Borno,Jere,Female,35-49,No,Host Community,Yes,No,Yes,Yes,MHPSS,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB043,Borno,Jere,Male,35-49,Yes,Returnee,No,No,No,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB044,Yobe,Damaturu,Male,18-24,Yes,Returnee,No,Yes,No,Yes,Livelihood Support,3,Adult (18+),No,No,3 Neutral,3
+PSB045,Yobe,Fune,Female,18-24,No,IDP,Yes,No,No,Yes,Education Support,3,Adult (18+),No,No,3 Neutral,3
+PSB046,Borno,Maiduguri (MMC),Male,18-24,No,IDP,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB047,Yobe,Damaturu,Male,35-49,No,Returnee,Yes,No,Yes,Yes,Education Support,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB048,Yobe,Fune,Female,35-49,No,Host Community,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB049,Borno,Jere,Male,18-24,No,Returnee,Yes,No,No,Yes,Livelihood Support,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB050,Borno,Jere,Female,18-24,No,Returnee,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB051,Yobe,Damaturu,Male,18-24,No,IDP,Yes,Yes,No,Yes,GBV,5,Adult (18+),No,Yes,5 Very satisfied,3
+PSB052,Yobe,Fune,Female,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB053,Yobe,Damaturu,Male,25-34,No,IDP,Yes,No,No,Yes,Child Protection,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB054,Borno,Maiduguri (MMC),Female,18-24,Yes,Host Community,No,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB055,Yobe,Fune,Female,18-24,No,Host Community,Yes,Yes,No,Yes,Education Support,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB056,Yobe,Damaturu,Male,25-34,No,Returnee,No,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB057,Yobe,Fune,Female,35-49,No,Host Community,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB058,Yobe,Damaturu,Female,10-14,Yes,Returnee,Yes,Yes,Yes,Yes,Not recorded,4,Child (10-17),Yes,Yes,4 Satisfied,1
+PSB059,Borno,Jere,Male,35-49,Yes,Host Community,No,No,No,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB060,Borno,Jere,Female,18-24,No,IDP,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB061,Borno,Maiduguri (MMC),Female,25-34,No,Host Community,No,No,Yes,Yes,GBV,3,Adult (18+),No,No,3 Neutral,4
+PSB062,Yobe,Fune,Female,18-24,No,IDP,Yes,Yes,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB063,Borno,Jere,Female,15-17,No,Host Community,No,No,Yes,Yes,GBV,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB064,Yobe,Damaturu,Male,35-49,No,Host Community,Yes,No,No,Yes,Education Support,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB065,Borno,Jere,Female,18-24,Yes,Returnee,Yes,Yes,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB066,Borno,Maiduguri (MMC),Female,35-49,No,Host Community,Yes,No,No,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB067,Yobe,Fune,Female,15-17,Yes,Returnee,Yes,Yes,Yes,No,Not applicable,2,Child (10-17),No,No,2 Dissatisfied,2
+PSB068,Yobe,Damaturu,Male,35-49,No,IDP,Yes,No,No,Yes,GBV,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB069,Borno,Jere,Male,25-34,Yes,Returnee,Yes,No,No,Yes,Livelihood Support,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB070,Yobe,Fune,Female,15-17,No,Host Community,Yes,Yes,No,No,Not applicable,5,Child (10-17),No,Yes,5 Very satisfied,2
+PSB071,Yobe,Damaturu,Female,18-24,No,Returnee,Yes,Yes,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB072,Yobe,Fune,Female,35-49,No,Returnee,No,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB073,Borno,Jere,Male,18-24,No,IDP,Yes,No,No,Yes,Not recorded,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB074,Borno,Maiduguri (MMC),Male,25-34,No,Returnee,Yes,No,Yes,Yes,Education Support,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB075,Yobe,Damaturu,Male,25-34,Yes,Host Community,No,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB076,Borno,Jere,Female,25-34,No,Host Community,No,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB077,Borno,Jere,Male,15-17,No,Host Community,No,Yes,Yes,Yes,Not recorded,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB078,Yobe,Fune,Female,25-34,No,Host Community,No,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB079,Yobe,Damaturu,Male,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB080,Borno,Maiduguri (MMC),Female,25-34,No,Host Community,No,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB081,Borno,Jere,Female,25-34,Yes,Host Community,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB082,Yobe,Fune,Female,10-14,No,Host Community,Yes,Yes,No,Yes,MHPSS,5,Child (10-17),Yes,Yes,5 Very satisfied,1
+PSB083,Yobe,Damaturu,Male,25-34,No,Host Community,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,4
+PSB084,Yobe,Fune,Male,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB085,Borno,Jere,Female,18-24,No,IDP,No,Yes,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB086,Yobe,Damaturu,Female,35-49,No,IDP,No,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB087,Yobe,Fune,Male,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB088,Yobe,Damaturu,Female,15-17,No,Returnee,Yes,No,No,No,Not applicable,3,Child (10-17),No,No,3 Neutral,2
+PSB089,Yobe,Fune,Female,35-49,Yes,Returnee,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB090,Yobe,Damaturu,Male,15-17,No,Returnee,No,No,Yes,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB091,Yobe,Fune,Female,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB092,Yobe,Damaturu,Female,35-49,No,Host Community,No,No,Yes,Yes,Education Support,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB093,Yobe,Fune,Female,25-34,Yes,Returnee,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB094,Borno,Maiduguri (MMC),Male,25-34,No,IDP,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB095,Yobe,Damaturu,Male,35-49,Yes,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB096,Yobe,Fune,Female,18-24,No,Returnee,Yes,Yes,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,3
+PSB097,Yobe,Damaturu,Female,18-24,No,Returnee,Yes,Yes,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,3
+PSB098,Yobe,Fune,Female,10-14,No,IDP,No,Yes,No,No,Not applicable,3,Child (10-17),No,No,3 Neutral,1
+PSB099,Borno,Jere,Female,35-49,No,Returnee,No,No,No,Yes,Not recorded,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB100,Yobe,Damaturu,Male,35-49,No,Returnee,Yes,No,Yes,Yes,Education Support,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB101,Yobe,Fune,Male,10-14,No,Host Community,Yes,No,Yes,No,Not applicable,1,Child (10-17),Yes,No,1 Very dissatisfied,1
+PSB102,Yobe,Damaturu,Male,35-49,No,Host Community,Yes,No,No,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB103,Borno,Jere,Male,15-17,No,IDP,Yes,Yes,No,No,Not applicable,5,Child (10-17),No,Yes,5 Very satisfied,2
+PSB104,Yobe,Fune,Female,35-49,No,IDP,No,No,Yes,Yes,MHPSS,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB105,Borno,Maiduguri (MMC),Male,25-34,No,Host Community,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB106,Yobe,Damaturu,Female,35-49,No,Host Community,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB107,Yobe,Fune,Male,25-34,No,Returnee,No,No,Yes,Yes,MHPSS,3,Adult (18+),No,No,3 Neutral,4
+PSB108,Yobe,Damaturu,Male,25-34,No,Host Community,Yes,No,Yes,Yes,Child Protection,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB109,Yobe,Fune,Female,25-34,Yes,Host Community,Yes,No,Yes,Yes,Not recorded,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB110,Yobe,Damaturu,Female,18-24,No,Returnee,Yes,Yes,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB111,Yobe,Fune,Male,25-34,No,IDP,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB112,Yobe,Damaturu,Male,10-14,No,Host Community,No,Yes,Yes,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,1
+PSB113,Yobe,Fune,Female,15-17,No,Host Community,Yes,Yes,Yes,No,Not applicable,2,Child (10-17),No,No,2 Dissatisfied,2
+PSB114,Borno,Jere,Female,35-49,No,Host Community,Yes,No,Yes,Yes,Livelihood Support,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB115,Yobe,Damaturu,Female,25-34,No,IDP,No,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,4
+PSB116,Borno,Jere,Female,35-49,No,IDP,Yes,No,Yes,Yes,Education Support,3,Adult (18+),No,No,3 Neutral,5
+PSB117,Borno,Maiduguri (MMC),Female,25-34,No,Host Community,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB118,Yobe,Fune,Female,35-49,Yes,Returnee,Yes,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB119,Borno,Jere,Female,25-34,Yes,Returnee,No,No,Yes,Yes,Not recorded,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB120,Borno,Jere,Female,25-34,No,Host Community,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB121,Yobe,Damaturu,Male,15-17,No,Returnee,Yes,Yes,Yes,Yes,MHPSS,3,Child (10-17),No,No,3 Neutral,2
+PSB122,Yobe,Fune,Male,35-49,No,IDP,No,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB123,Yobe,Damaturu,Female,15-17,Yes,Host Community,Yes,No,Yes,No,Not applicable,1,Child (10-17),No,No,1 Very dissatisfied,2
+PSB124,Borno,Maiduguri (MMC),Female,18-24,No,Host Community,No,Yes,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB125,Yobe,Fune,Female,35-49,No,Returnee,Yes,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB126,Yobe,Damaturu,Female,18-24,Yes,IDP,No,No,No,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,3
+PSB127,Borno,Jere,Male,35-49,Yes,IDP,No,No,Yes,Yes,MHPSS,3,Adult (18+),No,No,3 Neutral,5
+PSB128,Borno,Jere,Male,35-49,No,Host Community,No,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB129,Borno,Maiduguri (MMC),Male,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB130,Yobe,Fune,Female,35-49,No,Returnee,No,No,No,Yes,Not recorded,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB131,Yobe,Damaturu,Female,18-24,Yes,Returnee,Yes,Yes,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB132,Yobe,Fune,Female,35-49,Yes,IDP,Yes,No,No,Yes,GBV,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB133,Borno,Jere,Male,10-14,No,Returnee,Yes,Yes,Yes,Yes,Education Support,2,Child (10-17),Yes,No,2 Dissatisfied,1
+PSB134,Borno,Jere,Female,10-14,No,Host Community,Yes,No,Yes,No,Not applicable,4,Child (10-17),Yes,Yes,4 Satisfied,1
+PSB135,Borno,Maiduguri (MMC),Male,25-34,No,IDP,No,No,No,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,4
+PSB136,Yobe,Damaturu,Female,35-49,No,Host Community,No,No,Yes,Yes,MHPSS,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB137,Borno,Jere,Male,18-24,No,Host Community,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB138,Yobe,Fune,Male,18-24,No,Host Community,No,No,Yes,Yes,MHPSS,3,Adult (18+),No,No,3 Neutral,3
+PSB139,Yobe,Damaturu,Female,18-24,No,Host Community,Yes,Yes,No,No,Not applicable,3,Adult (18+),No,No,3 Neutral,3
+PSB140,Yobe,Fune,Male,35-49,No,IDP,Yes,No,No,Yes,Education Support,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB141,Yobe,Damaturu,Female,10-14,No,IDP,Yes,No,Yes,No,Not applicable,3,Child (10-17),Yes,No,3 Neutral,1
+PSB142,Yobe,Fune,Male,35-49,No,IDP,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,5
+PSB143,Borno,Jere,Male,35-49,No,Host Community,Yes,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB144,Borno,Maiduguri (MMC),Male,10-14,No,Host Community,Yes,No,Yes,Yes,GBV,4,Child (10-17),Yes,Yes,4 Satisfied,1
+PSB145,Borno,Jere,Female,35-49,Yes,Returnee,No,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB146,Yobe,Damaturu,Male,25-34,No,IDP,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,4
+PSB147,Borno,Jere,Male,10-14,No,Host Community,No,Yes,No,Yes,Livelihood Support,5,Child (10-17),No,Yes,5 Very satisfied,1
+PSB148,Borno,Maiduguri (MMC),Male,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB149,Yobe,Fune,Male,10-14,No,Returnee,No,Yes,Yes,No,Not applicable,5,Child (10-17),No,Yes,5 Very satisfied,1
+PSB150,Yobe,Damaturu,Female,35-49,Yes,Returnee,Yes,No,No,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,5
+PSB151,Borno,Jere,Male,15-17,Yes,IDP,Yes,Yes,Yes,Yes,Education Support,1,Child (10-17),No,No,1 Very dissatisfied,2
+PSB152,Borno,Jere,Female,18-24,Yes,Host Community,Yes,Yes,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,3
+PSB153,Borno,Maiduguri (MMC),Female,15-17,No,Host Community,Yes,Yes,Yes,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB154,Borno,Jere,Male,10-14,No,IDP,Yes,No,Yes,No,Not applicable,1,Child (10-17),Yes,No,1 Very dissatisfied,1
+PSB155,Borno,Jere,Female,25-34,No,Host Community,No,No,Yes,Yes,Education Support,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB156,Yobe,Fune,Male,15-17,No,Host Community,No,Yes,No,Yes,Not recorded,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB157,Borno,Maiduguri (MMC),Female,25-34,No,IDP,Yes,No,Yes,No,Not applicable,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB158,Borno,Jere,Male,18-24,No,Returnee,No,Yes,Yes,Yes,Education Support,1,Adult (18+),No,No,1 Very dissatisfied,3
+PSB159,Yobe,Damaturu,Male,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB160,Borno,Jere,Male,35-49,No,Returnee,Yes,No,No,Yes,Not recorded,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB161,Yobe,Fune,Male,35-49,No,Returnee,Yes,No,Yes,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB162,Borno,Maiduguri (MMC),Male,25-34,No,Returnee,Yes,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB163,Borno,Jere,Male,25-34,No,Returnee,Yes,No,No,No,Not applicable,3,Adult (18+),No,No,3 Neutral,4
+PSB164,Yobe,Damaturu,Male,10-14,No,Host Community,No,No,No,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,1
+PSB165,Borno,Jere,Male,35-49,No,Returnee,Yes,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB166,Yobe,Fune,Female,35-49,No,Returnee,Yes,No,No,Yes,Not recorded,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB167,Borno,Maiduguri (MMC),Female,25-34,No,Host Community,Yes,No,No,Yes,MHPSS,1,Adult (18+),No,No,1 Very dissatisfied,4
+PSB168,Borno,Jere,Female,35-49,No,IDP,Yes,No,No,Yes,Child Protection,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB169,Borno,Jere,Male,35-49,No,Host Community,Yes,No,No,Yes,MHPSS,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB170,Yobe,Damaturu,Female,25-34,No,Returnee,Yes,No,Yes,Yes,Not recorded,2,Adult (18+),No,No,2 Dissatisfied,4
+PSB171,Yobe,Fune,Male,35-49,Yes,Host Community,No,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB172,Yobe,Damaturu,Male,35-49,Yes,IDP,Yes,No,Yes,Yes,MHPSS,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB173,Yobe,Fune,Male,35-49,No,Returnee,Yes,No,Yes,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,5
+PSB174,Yobe,Damaturu,Female,25-34,Yes,IDP,Yes,No,No,Yes,Not recorded,5,Adult (18+),No,Yes,5 Very satisfied,4
+PSB175,Yobe,Fune,Male,18-24,No,Returnee,Yes,No,Yes,Yes,Education Support,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB176,Borno,Maiduguri (MMC),Male,10-14,No,Host Community,No,Yes,Yes,Yes,Education Support,4,Child (10-17),No,Yes,4 Satisfied,1
+PSB177,Borno,Jere,Male,35-49,No,IDP,Yes,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB178,Borno,Maiduguri (MMC),Female,35-49,No,IDP,No,No,Yes,No,Not applicable,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB179,Borno,Jere,Female,18-24,No,IDP,Yes,Yes,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,3
+PSB180,Yobe,Fune,Male,25-34,Yes,Returnee,Yes,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,4
+PSB181,Yobe,Fune,Male,18-24,No,IDP,No,Yes,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,3
+PSB182,Borno,Maiduguri (MMC),Female,35-49,No,Host Community,Yes,No,No,Yes,Child Protection,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB183,Borno,Jere,Male,18-24,No,Host Community,No,Yes,No,Yes,Child Protection,3,Adult (18+),No,No,3 Neutral,3
+PSB184,Borno,Maiduguri (MMC),Male,35-49,No,IDP,No,No,Yes,Yes,Education Support,3,Adult (18+),No,No,3 Neutral,5
+PSB185,Yobe,Fune,Female,35-49,No,Host Community,No,No,Yes,Yes,Education Support,5,Adult (18+),No,Yes,5 Very satisfied,5
+PSB186,Yobe,Fune,Female,35-49,Yes,IDP,No,No,No,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB187,Yobe,Fune,Female,10-14,No,Returnee,Yes,Yes,Yes,No,Not applicable,1,Child (10-17),Yes,No,1 Very dissatisfied,1
+PSB188,Borno,Jere,Female,35-49,No,Returnee,Yes,No,No,No,Not applicable,2,Adult (18+),No,No,2 Dissatisfied,5
+PSB189,Yobe,Fune,Female,25-34,No,Returnee,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,4
+PSB190,Yobe,Fune,Male,15-17,No,Host Community,No,No,Yes,No,Not applicable,3,Child (10-17),No,No,3 Neutral,2
+PSB191,Yobe,Fune,Female,10-14,No,IDP,Yes,Yes,No,No,Not applicable,4,Child (10-17),Yes,Yes,4 Satisfied,1
+PSB192,Borno,Maiduguri (MMC),Male,15-17,No,IDP,No,No,Yes,No,Not applicable,4,Child (10-17),No,Yes,4 Satisfied,2
+PSB193,Borno,Jere,Female,10-14,Yes,Returnee,No,Yes,No,No,Not applicable,3,Child (10-17),No,No,3 Neutral,1
+PSB194,Yobe,Fune,Male,10-14,Yes,IDP,Yes,No,Yes,No,Not applicable,1,Child (10-17),Yes,No,1 Very dissatisfied,1
+PSB195,Yobe,Fune,Male,35-49,Yes,Host Community,Yes,No,Yes,No,Not applicable,4,Adult (18+),No,Yes,4 Satisfied,5
+PSB196,Borno,Maiduguri (MMC),Male,25-34,No,Host Community,Yes,No,Yes,No,Not applicable,3,Adult (18+),No,No,3 Neutral,4

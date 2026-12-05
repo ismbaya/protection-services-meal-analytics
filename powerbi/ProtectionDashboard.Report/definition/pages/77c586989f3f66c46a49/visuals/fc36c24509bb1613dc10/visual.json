@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "fc36c24509bb1613dc10",
+  "position": {
+    "x": 20,
+    "y": 215,
+    "z": 10000,
+    "width": 820,
+    "height": 245,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "lga"
+                }
+              },
+              "queryRef": "beneficiaries.lga",
+              "nativeQueryRef": "lga"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "PSS Access %"
+                }
+              },
+              "queryRef": "beneficiaries.PSS Access %",
+              "nativeQueryRef": "PSS Access %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Referred %"
+                }
+              },
+              "queryRef": "beneficiaries.Referred %",
+              "nativeQueryRef": "Referred %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Satisfied %"
+                }
+              },
+              "queryRef": "beneficiaries.Satisfied %",
+              "nativeQueryRef": "Satisfied %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Access, referral and satisfaction by LGA'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

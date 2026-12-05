@@ -1,0 +1,2 @@
+expression DataFolder = "C:\Users\Simon Mbaya James\Documents\GitHub\protection-services-meal-analytics\data\clean\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 80501a1d-bc54-af88-d0d9-8edd03ca2f2a

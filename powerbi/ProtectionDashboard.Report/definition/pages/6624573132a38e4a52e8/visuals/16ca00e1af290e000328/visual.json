@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "16ca00e1af290e000328",
+  "position": {
+    "x": 1021.6,
+    "y": 90,
+    "z": 8000,
+    "width": 238.4,
+    "height": 110,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Child Livelihood Flags"
+                }
+              },
+              "queryRef": "beneficiaries.Child Livelihood Flags",
+              "nativeQueryRef": "Child Livelihood Flags"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

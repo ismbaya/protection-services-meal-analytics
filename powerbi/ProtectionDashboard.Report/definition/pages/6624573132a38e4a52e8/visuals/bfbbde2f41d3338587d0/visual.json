@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "bfbbde2f41d3338587d0",
+  "position": {
+    "x": 771.2,
+    "y": 90,
+    "z": 7000,
+    "width": 238.4,
+    "height": 110,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Dissatisfied %"
+                }
+              },
+              "queryRef": "beneficiaries.Dissatisfied %",
+              "nativeQueryRef": "Dissatisfied %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

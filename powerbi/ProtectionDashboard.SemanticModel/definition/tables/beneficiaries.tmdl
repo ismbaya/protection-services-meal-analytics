@@ -1,0 +1,183 @@
+table beneficiaries
+	lineageTag: 14d63c32-9d46-1385-16a6-2493dc19fc5c
+
+	measure 'Total Beneficiaries' = COUNTROWS(beneficiaries)
+		formatString: #,0
+		displayFolder: Reach
+		lineageTag: 31b8dd1c-9cc6-e1e5-8783-a6de9b97b59f
+
+	measure 'Female %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[sex] = "Female"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Reach
+		lineageTag: b894f75a-2caa-0d1c-4fba-499b0426f7ea
+
+	measure 'Disability %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[disability_status] = "Yes"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Reach
+		lineageTag: 3484cc7a-b1b6-d18f-7a1b-64637cfcc183
+
+	measure 'PSS Access %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[psychosocial_support_access] = "Yes"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Protection
+		lineageTag: 3b8fcbd6-bbe4-e32c-eace-500553d02cc6
+
+	measure 'Referred %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[protection_incident_referral] = "Yes"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Protection
+		lineageTag: 381ac835-b795-ee67-c13e-6aa88f9a7085
+
+	measure Referrals = CALCULATE([Total Beneficiaries], beneficiaries[protection_incident_referral] = "Yes")
+		formatString: #,0
+		displayFolder: Protection
+		lineageTag: 7a07d5f3-252c-d53c-d9a2-c63155742908
+
+	measure 'Livelihood Participation %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[livelihood_participation] = "Yes"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Protection
+		lineageTag: 0cc5eb8e-a2d2-3f42-4062-3604ce77d4fd
+
+	measure 'Children In School %' = CALCULATE(DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[school_attendance] = "Yes"), [Total Beneficiaries]), beneficiaries[age_band] = "Child (10-17)")
+		formatString: 0.0%
+		displayFolder: Protection
+		lineageTag: 360d08c8-1af7-4993-8fc0-c1c23ca52aa7
+
+	measure 'Avg Satisfaction' = AVERAGE(beneficiaries[satisfaction_score])
+		formatString: 0.00
+		displayFolder: Accountability
+		lineageTag: 56cc30e3-2ce4-2605-bfe5-f0492d89cc7c
+
+	measure 'Satisfied %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[satisfied] = "Yes"), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Accountability
+		lineageTag: 9d6a48a1-e5e8-4779-5ba1-8ab3728d5f4f
+
+	measure 'Dissatisfied %' = DIVIDE(CALCULATE([Total Beneficiaries], beneficiaries[satisfaction_score] <= 2), [Total Beneficiaries])
+		formatString: 0.0%
+		displayFolder: Accountability
+		lineageTag: bc84b4bb-bb31-9b20-52a4-1a7b95619d2a
+
+	measure 'Child Livelihood Flags' = CALCULATE([Total Beneficiaries], beneficiaries[flag_child_livelihood] = "Yes")
+		formatString: #,0
+		displayFolder: Safeguarding
+		lineageTag: 9efcccc5-8c97-3830-8323-c4f1a3c88424
+
+	column beneficiary_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: beneficiary_id
+		lineageTag: 4bc0fcd3-8151-6435-885f-03d1e8c78fd0
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+		lineageTag: 7553b3b7-6569-ec01-e381-6ceda9a7492d
+
+	column lga
+		dataType: string
+		summarizeBy: none
+		sourceColumn: lga
+		lineageTag: 5a16be4f-a267-bf1c-882e-aad445624b61
+
+	column sex
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sex
+		lineageTag: 63191000-dd40-a222-5a4e-d3fc56d43c7c
+
+	column age_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_group
+		sortByColumn: age_group_order
+		lineageTag: 5b68d8be-8dd4-272c-0c83-2a5be697bfe7
+
+	column disability_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: disability_status
+		lineageTag: 2f960162-b184-b94b-7df5-94c395f94415
+
+	column displacement_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: displacement_status
+		lineageTag: dca3966a-89ab-0985-282f-0439554b530f
+
+	column livelihood_participation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: livelihood_participation
+		lineageTag: 85bd1fd0-b24b-100b-e43e-67fae8669dbc
+
+	column school_attendance
+		dataType: string
+		summarizeBy: none
+		sourceColumn: school_attendance
+		lineageTag: 3114f649-30f1-9e2d-0ea9-99ad6fdfb80d
+
+	column psychosocial_support_access
+		dataType: string
+		summarizeBy: none
+		sourceColumn: psychosocial_support_access
+		lineageTag: 1ccceb05-8fa0-e24d-4e2c-e26fdc51a8f1
+
+	column protection_incident_referral
+		dataType: string
+		summarizeBy: none
+		sourceColumn: protection_incident_referral
+		lineageTag: 757e4a4c-e2f4-ba03-aecd-9aacd5d3f24f
+
+	column referral_service_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: referral_service_type
+		lineageTag: 4ef4ff67-484e-79fe-9e59-e84cb00f3d54
+
+	column satisfaction_score
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: satisfaction_score
+		lineageTag: 925b7977-7765-0dfa-e0e1-9597aff68faf
+
+	column age_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_band
+		lineageTag: 347ea755-2432-2db3-b63d-0edd87eca683
+
+	column flag_child_livelihood
+		dataType: string
+		summarizeBy: none
+		sourceColumn: flag_child_livelihood
+		lineageTag: 06f544f3-f203-2380-ea35-5f102bf2f9b7
+
+	column satisfied
+		dataType: string
+		summarizeBy: none
+		sourceColumn: satisfied
+		lineageTag: f54f75a3-c15d-90f5-fd2e-28c0313dd960
+
+	column satisfaction_level
+		dataType: string
+		summarizeBy: none
+		sourceColumn: satisfaction_level
+		lineageTag: 2c6beb25-9353-2ea9-ef48-a2131b619fe5
+
+	column age_group_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age_group_order
+		isHidden
+		lineageTag: e825bc63-8549-a807-3fc3-f2928e2b9b33
+
+	partition beneficiaries = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "beneficiaries_clean.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Promoted, {"beneficiary_id", "state", "lga", "sex", "age_group", "disability_status", "displacement_status", "livelihood_participation", "school_attendance", "psychosocial_support_access", "protection_incident_referral", "referral_service_type", "satisfaction_score", "age_band", "flag_child_livelihood", "satisfied", "satisfaction_level", "age_group_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"beneficiary_id", type text}, {"state", type text}, {"lga", type text}, {"sex", type text}, {"age_group", type text}, {"disability_status", type text}, {"displacement_status", type text}, {"livelihood_participation", type text}, {"school_attendance", type text}, {"psychosocial_support_access", type text}, {"protection_incident_referral", type text}, {"referral_service_type", type text}, {"satisfaction_score", Int64.Type}, {"age_band", type text}, {"flag_child_livelihood", type text}, {"satisfied", type text}, {"satisfaction_level", type text}, {"age_group_order", Int64.Type}}, "en-GB")
+				in
+				    Typed

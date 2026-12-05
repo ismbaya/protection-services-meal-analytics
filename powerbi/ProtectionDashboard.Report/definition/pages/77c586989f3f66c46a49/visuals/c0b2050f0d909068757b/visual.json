@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "c0b2050f0d909068757b",
+  "position": {
+    "x": 850,
+    "y": 215,
+    "z": 11000,
+    "width": 410,
+    "height": 245,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "displacement_status"
+                }
+              },
+              "queryRef": "beneficiaries.displacement_status",
+              "nativeQueryRef": "displacement_status"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "beneficiaries"
+                    }
+                  },
+                  "Property": "Total Beneficiaries"
+                }
+              },
+              "queryRef": "beneficiaries.Total Beneficiaries",
+              "nativeQueryRef": "Total Beneficiaries"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Beneficiaries by displacement status'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
