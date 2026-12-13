@@ -25,6 +25,20 @@ A MEAL analytics project on 196 beneficiaries of a protection programme in four 
 
 The script also stops if an ID repeats, an LGA sits in the wrong state, or a satisfaction score falls outside 1 to 5. Programme names and ID prefixes were removed from the published file.
 
+## Power BI dashboard
+
+The report is in [`powerbi/ProtectionDashboard.pbix`](powerbi/ProtectionDashboard.pbix) (also saved as a Power BI project, `.pbip`, in the same folder).
+
+**Protection overview**
+
+![Protection overview](powerbi/screens/page1-protection-overview.png)
+
+**Inclusion and safeguarding**
+
+![Inclusion and safeguarding](powerbi/screens/page2-inclusion-safeguarding.png)
+
+To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to this repo's data\clean folder.
+
 ## How it is built
 
 | Step | Tool | Files |
