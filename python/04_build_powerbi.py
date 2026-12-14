@@ -64,5 +64,5 @@ pages = [
 pb.build(ROOT / "powerbi", "ProtectionDashboard", [{"name": T, "csv": "beneficiaries_clean.csv", "columns": cols,
           "sort_by": {"age_group": "age_group_order"}, "hidden": ["age_group_order"]}],
          measures, pages,
-         data_folder=r"C:\PortfolioData\Documents\GitHub\protection-services-meal-analytics\data\clean" + "\\")
+         data_folder=r"C:\PortfolioData\protection-services-meal-analytics\data\clean" + "\\")
 print("Power BI project written")

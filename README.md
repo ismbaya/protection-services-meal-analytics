@@ -37,7 +37,7 @@ The report is in [`powerbi/ProtectionDashboard.pbix`](powerbi/ProtectionDashboar
 
 ![Inclusion and safeguarding](powerbi/screens/page2-inclusion-safeguarding.png)
 
-To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to this repo's data\clean folder.
+To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to the data\clean folder wherever you cloned this repo, ending with a backslash. It ships set to `C:\PortfolioData\protection-services-meal-analytics\data\clean\`.
 
 ## How it is built
 
